@@ -11,11 +11,14 @@ export const DEFAULT_MODEL = "z-ai/glm-5.3-flash";
 
 export const MODELS = [
   { id: "z-ai/glm-5.3-flash", label: "glm-5.3-flash", persona: 1 },
-  { id: "z-ai/glm-5.3", label: "glm-5.3", persona: 1, extraBody: { chat_template_kwargs: { thinking: false }, max_tokens: 4096 } },
-  { id: "moonshotai/kimi-k3", label: "kimi-k3", persona: 2, extraBody: { reasoning_effort: "low", thinking: { type: "disabled" }, max_tokens: 16384 } },
-  { id: "deepseek-ai/deepseek-v4.1-flash", label: "deepseek-v4.1-flash", persona: 1 },
-  { id: "nvidia/nemotron-3-ultra-550b-a55b", label: "nemotron-ultra", persona: 2 },
   { id: "google/gemma-4-31b-it", label: "gemma-4-31b", persona: 1 },
+  { id: "nvidia/nemotron-3-ultra-550b-a55b", label: "nemotron-ultra", persona: 2 },
+  { id: "nvidia/nemotron-3-super-120b-a12b", label: "nemotron-super", persona: 2 },
+  { id: "nvidia/nemotron-3.5-lightning-30b-a3b", label: "nemotron-lightning", persona: 2 },
+  { id: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning", label: "nemotron-nano", persona: 2 },
+  { id: "meta/muse-glimmer-30b", label: "muse-glimmer-30b", persona: 2 },
+  { id: "writer/palmyra-creative-122b", label: "palmyra-creative", persona: 1 },
+  { id: "openai/gpt-oss-20b", label: "gpt-oss-20b", persona: 3 },
 ];
 
 // 内置人物模板 #1（deepseek/glm）——不会下发到网页
